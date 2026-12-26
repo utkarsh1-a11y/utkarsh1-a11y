@@ -86,6 +86,7 @@ Hi, I'm Utkarsh 👋
 <a href="https://claude.ai/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg" width="40"/></a>
 <a href="https://gemini.google.com/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/gemini-color.svg" width="40"/></a>
 <a href="https://www.canva.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/canva/canva-original.svg" width="40"/></a>
+<a href="https://www.office.com/"><img src="https://api.iconify.design/mdi/microsoft-office.svg?color=%23EB3C00" width="40" alt="Microsoft Office"/></a>
 <a href="https://www.notion.so/"><img src="https://skillicons.dev/icons?i=notion" width="40"/></a>
 
 </p>
