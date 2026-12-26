@@ -73,19 +73,19 @@ Hi, I'm Utkarsh 👋
 <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" width="40"/></a>
 <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="40"/></a>
 <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="40"/></a>
-<a href="https://www.python.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=python" width="40"/></a>
-<a href="https://www.java.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=java" width="40"/></a>
-<a href="https://www.docker.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=docker" width="40"/></a>
-<a href="https://git-scm.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=git" width="40"/></a>
-<a href="https://github.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=github" width="40"/></a>
-<a href="https://vercel.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=vercel" width="40"/></a>
-<a href="https://ui.shadcn.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=shadcn" width="40"/></a>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" width="40"/></a>
+<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" width="40"/></a>
+<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="40"/></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="40"/></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="40"/></a>
+<a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel" width="40"/></a>
+<a href="https://ui.shadcn.com/"><img src="https://cdn.simpleicons.org/shadcnui/000000/ffffff" width="40"/></a>
 <a href="https://www.jetbrains.com/idea/"><img src="https://skillicons.dev/icons?i=idea" width="40"/></a>
-<a href="https://code.visualstudio.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=vscode" width="40"/></a>
-<a href="https://chat.openai.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt" width="40"/></a>
-<a href="https://claude.ai/"><img src="https://go-skill-icons.vercel.app/api/icons?i=claude" width="40"/></a>
-<a href="https://gemini.google.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=gemini" width="40"/></a>
-<a href="https://www.canva.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=canva" width="40"/></a>
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="40"/></a>
+<a href="https://chat.openai.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/openai.png"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/openai.png" width="40"/></picture></a>
+<a href="https://claude.ai/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg" width="40"/></a>
+<a href="https://gemini.google.com/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/gemini-color.svg" width="40"/></a>
+<a href="https://www.canva.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/canva/canva-original.svg" width="40"/></a>
 <a href="https://www.notion.so/"><img src="https://skillicons.dev/icons?i=notion" width="40"/></a>
 
 </p>
