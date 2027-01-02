@@ -74,6 +74,7 @@ Hi, I'm Utkarsh 👋
 <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="40"/></a>
 <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="40"/></a>
 <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" width="40"/></a>
+<a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" width="40"/></a>
 <a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" width="40"/></a>
 <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="40"/></a>
 <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="40"/></a>
